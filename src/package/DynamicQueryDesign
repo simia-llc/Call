@@ -1,0 +1,14 @@
+<QueryDiagramDataSet xmlns="http://www.epicor.com/Ice/300/BO/BAQDesigner/QueryDiagram">
+  <QueryDiagram>
+    <Company>CALLDEMO</Company>
+    <QueryID>CallUBAQ</QueryID>
+    <SubQueryID>bfda8d37-4e6b-5844-9bb4-2d89f3dd717e</SubQueryID>
+    <Seq>1</Seq>
+    <Data>QlpoOTFBWSZTWeTPsZMAAA5fgAASAAHqhRwAGQAmo54gIABqEqn6iGnpGgAGmgVVNAAAAAXMGgzOiCZ6C8Ua3pB0UR8OxYVicKQeTmpcHO/pHN5CEDhQqOkr2csMXyZYePlD8XckU4UJDkz7GTA=</Data>
+    <SysRevID>0</SysRevID>
+    <SysRowID>00000000-0000-0000-0000-000000000000</SysRowID>
+    <IsKinetic>false</IsKinetic>
+    <DiagramVersion />
+    <RowMod />
+  </QueryDiagram>
+</QueryDiagramDataSet>

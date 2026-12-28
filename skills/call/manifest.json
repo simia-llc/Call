@@ -1,0 +1,36 @@
+{
+  "product": "Call",
+  "skill": "call",
+  "version": "1.1.0",
+  "methodsContract": 1,
+  "nativePackages": {
+    "dist/4.3.200/CallLib.efxj": "7f05d5cad6bf13deefcf56dca895fbfad8a18690b06e9a4581b3b57f31b65001",
+    "dist/4.3.200/CallUBAQ.baq": "0bcb630bacbc1777507769121d0b5ebff114b95553d27f2fb722f5a0f08d4c0e",
+    "dist/5.1.100/CallLib.efxj": "ac344c97f5e3dec9e9f357931ec698da93651d0610736be1dee0dc288ffabc97",
+    "dist/5.1.100/CallUBAQ.baq": "05fbd21ebf5a10ad67f2ddd64668017ab630456f017401f29bedec66f7157ac4",
+    "dist/5.2.100/CallLib.efxj": "5101d66e6c1508176864300aa9c017a83d6e7f2b7764e93076e8fa81b93d2331",
+    "dist/5.2.100/CallUBAQ.baq": "38008f09870c3acd7c44ba7ddb72d7aaff7474074838e382f5ab9f9993b0d407"
+  },
+  "packageLanes": [
+    "4.3.200",
+    "5.1.100",
+    "5.2.100"
+  ],
+  "copyright": "Copyright 2026 Simia LLC",
+  "license": "Apache-2.0",
+  "licenseStatus": "Copyright 2026 Simia LLC. Licensed under the Apache License, Version 2.0.",
+  "files": {
+    "SKILL.md": "8ba41df8c46b4408cb2c17d7edb686027931ea9b9ef9f4b91e2607edde4b9ccd",
+    "references/integration.md": "3dff26603565bccf16554e55fb64805db947d6a08df496ff3641cbef117b6025",
+    "references/installation.md": "ef1a230d0594b8887fec2a5f8ebbb5d312dc4e8cc4b199f729a638f7f1e757fe",
+    "references/contract.md": "15845ffcd2b01b9254e1e51c8affecd8c19ec66e450cc8e48c2907d496d9dd7e",
+    "references/LEARN-CALL.md": "94eaf1c50357b2cc436df8b77b07b76a04de002ef01050bec335272a3f996c73",
+    "references/HOW-IT-WORKS.md": "ce715a50b0011a16df6d20ec85ded71743dd14c2de4cc4f7836a8902c56747d4",
+    "references/TRANSPORT.md": "69bba97ac9e0a948740b8c03e4cf65f909cfab402326ec47e0b516d47b8af807",
+    "references/VERSION-2024.md": "04d93b1d7f6ec776d2aa05dc322ad6ec2ef962f5c7b504110a184ae10990eacf",
+    "assets/UseCall.cs": "27337519e3bafb2c9f915835bfd2a38f5c4a217e086c0ef91bbdfec5e3a334c2",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE.md": "284d5733bdda02562b9d1b2ca29737e68d2582e49688694a232526d9c126b035",
+    "THIRD-PARTY-NOTICES.md": "2a18604d30b682786a0b07a4b0d2a1dbffc39f814d3fbc17e8460932ea4f5ba0"
+  }
+}

@@ -1,0 +1,143 @@
+<BAQDesignerDataSet xmlns="http://www.epicor.com/Ice/300/BO/BAQDesigner/BAQDesigner">
+  <DynamicQueryDesigner>
+    <Company>CALLDEMO</Company>
+    <QueryID>CallUBAQ</QueryID>
+    <AuthorID />
+    <Description>CallUBAQ</Description>
+    <DisplayPhrase>/*
+ * Disclaimer!!!
+ * This is not a real query being executed, but a simplified version for general vision.
+ * Executing it with any other tool may produce a different result.
+ */
+ 
+select 
+	('Call/Call') as [Calculated_Call]</DisplayPhrase>
+    <IsShared>true</IsShared>
+    <Version>5.1.100.0</Version>
+    <CGCCode />
+    <XCompany>false</XCompany>
+    <GlbCompany />
+    <Updatable>true</Updatable>
+    <ExtQuery>false</ExtQuery>
+    <ExtDatasourceName />
+    <SystemFlag>false</SystemFlag>
+    <Extension />
+    <SysRevID>0</SysRevID>
+    <SysRowID>00000000-0000-0000-0000-000000000000</SysRowID>
+    <SecCode>BAQDEFAULT</SecCode>
+    <UseLiveDB>true</UseLiveDB>
+    <Comment />
+    <LastUpdatedBy />
+    <IsProtected>false</IsProtected>
+    <BPMUpdateOnly>false</BPMUpdateOnly>
+    <AllCompanies>false</AllCompanies>
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </DynamicQueryDesigner>
+  <QuerySubQueryDesigner>
+    <Company>CALLDEMO</Company>
+    <QueryID>CallUBAQ</QueryID>
+    <SubQueryID>bfda8d37-4e6b-5844-9bb4-2d89f3dd717e</SubQueryID>
+    <Name>SubQuery1</Name>
+    <Type>TopLevel</Type>
+    <Seq>1</Seq>
+    <IsUnion>false</IsUnion>
+    <LeftP />
+    <RightP />
+    <SelectListClause>All</SelectListClause>
+    <TopRowExpr>0</TopRowExpr>
+    <TopInPercent>false</TopInPercent>
+    <TopWithTies>false</TopWithTies>
+    <SysRevID>0</SysRevID>
+    <SysRowID>00000000-0000-0000-0000-000000000000</SysRowID>
+    <OrderByOffSet />
+    <OrderByFetch />
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </QuerySubQueryDesigner>
+  <QueryTableDesigner>
+    <Company>CALLDEMO</Company>
+    <QueryID>CallUBAQ</QueryID>
+    <SubQueryID>bfda8d37-4e6b-5844-9bb4-2d89f3dd717e</SubQueryID>
+    <TableID>Calculated</TableID>
+    <Seq>-1</Seq>
+    <DBSchemaName />
+    <DBTableName />
+    <TableType>TT</TableType>
+    <IsSummaryTable>false</IsSummaryTable>
+    <IsVisibleInDesigner>false</IsVisibleInDesigner>
+    <Modifiers />
+    <SystemFlag>false</SystemFlag>
+    <SysRevID>0</SysRevID>
+    <SysRowID>00000000-0000-0000-0000-000000000000</SysRowID>
+    <PivotFunction />
+    <PivotDataType />
+    <PivotFieldFormat />
+    <Options />
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </QueryTableDesigner>
+  <QueryFieldDesigner>
+    <Company>CALLDEMO</Company>
+    <QueryID>CallUBAQ</QueryID>
+    <SubQueryID>bfda8d37-4e6b-5844-9bb4-2d89f3dd717e</SubQueryID>
+    <TableID>Calculated</TableID>
+    <FieldName>CallUBAQ</FieldName>
+    <Seq>1</Seq>
+    <DBSchemaName />
+    <DBTableName />
+    <DBFieldName />
+    <DataType>nvarchar</DataType>
+    <Description />
+    <External>false</External>
+    <IsCalculated>true</IsCalculated>
+    <Formula>'Call/Call'</Formula>
+    <FieldFormat>x(8)</FieldFormat>
+    <FieldLabel>CallUBAQ</FieldLabel>
+    <LikeDataFieldTableID />
+    <LikeDataFieldSeq>0</LikeDataFieldSeq>
+    <Aggregation />
+    <IsGroupBy>false</IsGroupBy>
+    <UseLike>false</UseLike>
+    <LikeDataFieldName />
+    <Updatable>false</Updatable>
+    <RaiseEvent>false</RaiseEvent>
+    <QuickSearchID />
+    <DropDown>false</DropDown>
+    <UpdInitExpression />
+    <Alias>Calculated_Call</Alias>
+    <IsRequired>false</IsRequired>
+    <IsReadOnly>false</IsReadOnly>
+    <DefaultValue />
+    <SystemFlag>false</SystemFlag>
+    <SysRevID>0</SysRevID>
+    <SysRowID>00000000-0000-0000-0000-000000000000</SysRowID>
+    <SubquerySet_Alias />
+    <SubquerySet_DataType />
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </QueryFieldDesigner>
+  <QueryUpdateSettingsDesigner>
+    <Company>CALLDEMO</Company>
+    <QueryID>CallUBAQ</QueryID>
+    <AllowAddNew>false</AllowAddNew>
+    <AddNewLabel />
+    <SupportMDR>false</SupportMDR>
+    <UpdatableType>A</UpdatableType>
+    <UpdatableBO />
+    <BOSystemCode />
+    <UpdateMethod />
+    <SCUrl />
+    <SCWorkflow />
+    <SCCtxUser />
+    <SCCtxPwd />
+    <SystemFlag>false</SystemFlag>
+    <SysRevID>0</SysRevID>
+    <SysRowID>00000000-0000-0000-0000-000000000000</SysRowID>
+    <SCUserID />
+    <SCPassword />
+    <SCCtxUrl />
+    <BitFlag>0</BitFlag>
+    <RowMod />
+  </QueryUpdateSettingsDesigner>
+</BAQDesignerDataSet>

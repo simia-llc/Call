@@ -1,0 +1,7 @@
+# Release manifests cover exact artifact bytes. Do not convert line endings.
+* -text whitespace=cr-at-eol
+# Markdown hard breaks and existing end spacing belong to the authored guides.
+*.md whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+*.pdf binary
+*.zip binary
+*.baq binary

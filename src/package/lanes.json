@@ -1,0 +1,17 @@
+{
+  "4.3.200": {
+    "description": "Native package version 4.3.200",
+    "packageVersion": "4.3.200",
+    "bpmLanguage": "C# 6 compatible"
+  },
+  "5.1.100": {
+    "description": "Native package version 5.1.100",
+    "packageVersion": "5.1.100",
+    "bpmLanguage": "C# 6 compatible"
+  },
+  "5.2.100": {
+    "description": "Native package version 5.2.100",
+    "packageVersion": "5.2.100",
+    "bpmLanguage": "C# 6 compatible"
+  }
+}

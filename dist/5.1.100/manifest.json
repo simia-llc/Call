@@ -1,0 +1,52 @@
+{
+  "product": "Call",
+  "version": "1.1.0",
+  "contract": 1,
+  "copyright": "Copyright 2026 Simia LLC",
+  "license": "Apache-2.0",
+  "licenseStatus": "Copyright 2026 Simia LLC. Licensed under the Apache License, Version 2.0.",
+  "installationTemplate": false,
+  "installationDefaults": {
+    "company": "CALLDEMO",
+    "owner": "CALLOWNER"
+  },
+  "licenseFiles": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE.md": "284d5733bdda02562b9d1b2ca29737e68d2582e49688694a232526d9c126b035"
+  },
+  "targetEpicorPackageVersion": "5.1.100",
+  "lane": "5.1.100",
+  "compatibilityProfile": {
+    "description": "Native package version 5.1.100",
+    "packageVersion": "5.1.100",
+    "bpmLanguage": "C# 6 compatible"
+  },
+  "releaseQualified": false,
+  "nativeQualification": "Not performed by the local build",
+  "files": {
+    "CallLib.efxj": "ac344c97f5e3dec9e9f357931ec698da93651d0610736be1dee0dc288ffabc97",
+    "CallUBAQ.baq": "05fbd21ebf5a10ad67f2ddd64668017ab630456f017401f29bedec66f7157ac4"
+  },
+  "source": {
+    "src/bpm/Call.cs": "a9d0003a7d12bea7014bd0dcd26b055ae6861392cbb888f9c7db80e2f97aa508",
+    "src/functions/Call.cs": "0c9b96480ee6aeb312544f9718c44ac413b377e3bb7616076aef96d3bf0de9d5",
+    "src/functions/Get.cs": "9fe23dbfbbcf2d5245ada0e1f4f4a09272738a86c977dd87b29967cfae4ea4da",
+    "src/functions/Packed.cs": "98df3a12bf1826688d8cff35cdee894e98c6de4dbe8e0551d446188d783004bc",
+    "src/functions/ReadSignature.cs": "5bf9361fe971824527643e7550be63795c3934b1d7e37ce2b95d31c073f5aa98",
+    "src/functions/Rest.cs": "a8ea637dd6af5d594e3b053dbe1ee6f8d76dfc858f87719b03382f6f3698b142",
+    "src/functions/RestCore.cs": "8e1153f2a2ceabae1d64e2b459baddf45a6e1831c075c58ff2bc65202013003e",
+    "src/functions/RestNamed.cs": "21a2f64ffcc24c8238bb0a457865f1d53e4379e268773c4107a1f67993457c4f",
+    "src/package/BAQVersion": "51943942f3d05fb83ca8ee54dda4464ac8333076c50b8c7730774b9606f22ed4",
+    "src/package/BpMethodDataset": "c90fadca802e9ee0fc3125bfd48552ef84def0a143a2dd9e120847b61f639bff",
+    "src/package/DynamicQuery": "60b85d4829d10501e507b667ad40fb671a45facec9ba758e82c0e0b2550efe0d",
+    "src/package/DynamicQueryDesign": "0b1bab6303b3dfda91efa78acb63cb2e4347fae6008539758311b6d3eac16a19",
+    "src/package/lanes.json": "a841c380fcf1d008035a80e62be801c6d432a1bf0bb5201f59fc17bcd902b7e7",
+    "src/package/QueryDependencies": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/package/settings.json": "8be804fb2bdee574c0ff07ff8952750814476053ccf3467018195e41ba303d19",
+    "src/package/version": "efa095e957af59293e89564dd2902c79f8fae5f5d40f9d27268354183dbbbf68",
+    "src/queries/Signature.json": "ad3c04e44d6acc448c544f06fc2f763e80b1d0247712187c3e472408a3b0c935",
+    "src/shared/Details.cs": "7a5165d2e1d58a2beaa25fdba82b2d92ef1b70ddedb0c238c0ce97cc81ceb20a",
+    "src/shared/RestGate.cs": "3cfbc55bc19ebe81face15927de6d7b03d6b03c7731a9673618ac6dcc68c084d",
+    "src/shared/UseCall.cs": "27337519e3bafb2c9f915835bfd2a38f5c4a217e086c0ef91bbdfec5e3a334c2"
+  }
+}
